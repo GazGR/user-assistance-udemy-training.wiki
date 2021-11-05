@@ -6,3 +6,5 @@ Here is my documentation.
 ---|---|---|---
 |Col 1 Text|Col 2 Text|Col 3 Text|
 ---|---|---|---
+
+![This is a fire wolf](https://github.com/GazGR/user-assistance-udemy-training/blob/main/fiery%20wolf.jpg)
