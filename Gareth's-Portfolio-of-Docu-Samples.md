@@ -8,3 +8,5 @@ Here is my documentation.
 ---|---|---|---
 
 ![This is a fire wolf](https://github.com/GazGR/user-assistance-udemy-training/blob/main/fiery%20wolf.jpg)
+
+[gazgouws@gmail.com](mailto:gazgouws@gmail.com)
